@@ -1,0 +1,5 @@
+## Purpose &amp; Authority
+
+The consequences of a criminal conviction reach far beyond the sentence imposed. In addition to the loss of one's liberty through incarceration or government supervision, convictions often trigger consequences beyond those imposed by a court. For example, based on the nature of a conviction, one could lose his/her driver's License or eligibility for federal student loans. The [National Inventory of the Collateral Consequences of Conviction](http://www.abacollateralconsequences.org/) (NICCC) provides a rather robust collection of these collateral consequences. 
+
+Unfortunately, the consequences are so numerous that human-readable presentation is, shall we say, a tad overwhelming. By knowing a little about what's important to someone facing these consequences, this project attempts to better present the information, filtering out irrelevant consequences and displaying ordered by relevancy to the user. 
